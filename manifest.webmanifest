@@ -1,7 +1,7 @@
 {
   "id": "/samtranslator/",
-  "name": "샘치과 통역기",
-  "short_name": "샘 통역기",
+  "name": "Sam translator",
+  "short_name": "Sam translator",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",
